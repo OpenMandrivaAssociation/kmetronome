@@ -12,7 +12,6 @@ Url:		https://kmetronome.sourceforge.io/
 Source0:	https://github.com/pedrolcl/kmetronome/archive/v%{version}/%{name}-%{version}.tar.gz
 BuildRequires:		cmake >= 3.16
 BuildRequires:		make
-BuildRequires:		clang
 BuildRequires:		gettext
 BuildRequires:		gzip-utils
 BuildRequires:		qmake-qt6
